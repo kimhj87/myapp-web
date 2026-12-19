@@ -186,18 +186,18 @@
       </form>
       
       <div class="contact">
-        문의: <a href="mailto:kimhj87@naver.com">kimhj87@naver.com</a>
+        문의: <a href="mailto:sisterstable.by3@gmail.com">sisterstable.by3@gmail.com</a>
       </div>
     </div>
     
     <div id="successSection" class="success-msg">
-      <div class="check">✅</div>
-      <h3>삭제 요청이 접수되었습니다</h3>
+      <div class="check">✉️</div>
+      <h3>아직 접수 전입니다</h3>
       <p>
-        영업일 기준 7일 이내에 처리됩니다.<br>
-        처리 완료 시 별도 안내드리겠습니다.<br><br>
-        문의사항이 있으시면<br>
-        <a href="mailto:kimhj87@naver.com">kimhj87@naver.com</a>으로 연락해 주세요.
+        열린 메일 앱에서 <strong>보내기</strong>를 눌러야 삭제 요청이 접수됩니다.<br>
+        접수 후 영업일 기준 7일 이내에 처리하고 안내드리겠습니다.<br><br>
+        메일 앱이 열리지 않으면 이름과 가입한 전화번호를 적어<br>
+        <a href="mailto:sisterstable.by3@gmail.com">sisterstable.by3@gmail.com</a>으로 보내 주세요.
       </p>
     </div>
   </div>
@@ -236,14 +236,14 @@
         localStorage.setItem('deleteRequests', JSON.stringify(requests));
       } catch(e) {}
       
-      // 성공 화면 표시
+      // 메일 전송 안내 화면 표시
       setTimeout(() => {
         document.getElementById('formSection').style.display = 'none';
         document.getElementById('successSection').style.display = 'block';
       }, 500);
       
       // 관리자에게 이메일 전송 시도
-      window.open('mailto:kimhj87@naver.com?subject=' + subject + '&body=' + body, '_self');
+      window.open('mailto:sisterstable.by3@gmail.com?subject=' + subject + '&body=' + body, '_self');
     }
   </script>
 </body>
